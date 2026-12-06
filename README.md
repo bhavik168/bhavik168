@@ -5,6 +5,7 @@
 ### Full Stack Developer · AI Systems · Seattle, WA
 
 [![Portfolio](https://img.shields.io/badge/bhavikmehta.dev-000000?style=flat-square&logo=vercel&logoColor=white)](https://bhavikmehta.dev?utm_source=github_readme)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=rss&logoColor=white)](https://bhavikmehta.dev/blog?utm_source=github_readme)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhavikmehta1101)
 [![Email](https://img.shields.io/badge/mehtabhavik168@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mehtabhavik168@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-PDF-5DD62C?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/bhavik168/bhavik168/raw/main/Bhavik_Mehta_Resume_2026.pdf)
@@ -91,7 +92,7 @@ I care about the gap between code that runs and code that ships. Looking for ful
 - **I designed it, Claude Code built it** — every architectural call was mine: App Router structure, per-section color system, component hierarchy, animation strategy. Claude Code handled implementation via a custom multi-agent setup (separate agents for animations, UI, blog, SEO, performance), each scoped to skill files I wrote to encode my own design rules
 - **Neo-brutalist design system, designed from scratch** — I made the call to ditch component libraries entirely: sharp geometric edges, fixed per-section palettes, Syne/Space Grotesk/DM Sans type hierarchy, GSAP ScrollTrigger synced with Lenis smooth scroll. Every visual decision was deliberate, every pixel was intentional
 - **PostHog wired in as a real analytics layer** — not just page views. I instrumented scroll depth, section engagement, and click patterns to understand which parts of the site actually hold attention. Same setup I'd use in a production SaaS — because treating your portfolio like a toy shows
-- **MDX blog pipeline that gets out of the way** — I wanted writing to feel like `git push`, not a CMS workflow. Posts live in `/content/blog/`, frontmatter handles metadata, Vercel CI deploys on push. gray-matter parses it, draft flags keep things clean, and the whole thing took under an hour to wire up
+- **[MDX blog pipeline](https://bhavikmehta.dev/blog?utm_source=github_readme) that gets out of the way** — I wanted writing to feel like `git push`, not a CMS workflow. Posts live in `/content/blog/`, frontmatter handles metadata, Vercel CI deploys on push. gray-matter parses it, draft flags keep things clean, and the whole thing took under an hour to wire up
 
 ---
 
